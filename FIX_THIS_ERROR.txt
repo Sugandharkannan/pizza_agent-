@@ -1,0 +1,30 @@
+═══════════════════════════════════════════════════════════════
+  STOP USING: http://0.0.0.0:3333/
+  USE THIS INSTEAD: http://localhost:3333/docs
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Open your web browser (Chrome, Firefox, Edge, etc.)
+
+STEP 2: In the address bar, type EXACTLY this:
+        http://localhost:3333/docs
+
+STEP 3: Press Enter
+
+You should see the FastAPI documentation page.
+
+═══════════════════════════════════════════════════════════════
+
+WHY THIS HAPPENS:
+- 0.0.0.0 is NOT a real address you can type in a browser
+- It's only used in server code to mean "listen on all interfaces"
+- You MUST use "localhost" or "127.0.0.1" instead
+
+═══════════════════════════════════════════════════════════════
+
+OTHER WORKING URLs:
+- http://localhost:3333/health
+- http://localhost:3333/mcp/tools
+- http://127.0.0.1:3333/docs (same as localhost)
+
+═══════════════════════════════════════════════════════════════
+

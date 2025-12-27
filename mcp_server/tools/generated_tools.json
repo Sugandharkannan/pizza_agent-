@@ -1,0 +1,48 @@
+[
+  {
+    "name": "get_pizza_menu",
+    "description": "Get pizza menu",
+    "input_schema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "place_a_pizza_order",
+    "description": "Place a pizza order",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "pizza": {
+          "type": "string",
+          "description": ""
+        },
+        "size": {
+          "type": "string",
+          "description": ""
+        }
+      },
+      "required": [
+        "pizza",
+        "size"
+      ]
+    }
+  },
+  {
+    "name": "track_order",
+    "description": "Track order",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": ""
+        }
+      },
+      "required": [
+        "order_id"
+      ]
+    }
+  }
+]
